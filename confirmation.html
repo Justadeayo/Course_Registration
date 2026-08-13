@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Registration Confirmed</title>
+
+    <link rel="stylesheet" href="css/index.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"  />
+  </head>
+  <body>
+    <div class="main-container">
+      <header class="reg-header">
+        <div class="header-left">
+          <h1>SWE Course Registration System(Group 2)</h1>
+
+          <p class="subtitle">Prototyping Model</p>
+        </div>
+
+        <div class="header-right">
+          <button
+            id="logoutBtn"
+            class="nav-link"
+            style="background: none; border: none; cursor: pointer"
+          >
+            Logout
+          </button>
+        </div>
+      </header>
+
+      <main class="login-card registration-card">
+        <div
+          class="error-banner"
+          id="successBanner"
+          style="
+            display: block;
+            background-color: #e6ffed;
+            color: #28a745;
+            border-color: #28a745;
+            padding: 5px;
+          "
+        >
+          <i class="fa fa-check-circle">Successfully registered for
+          courses! </i>
+        </div>
+
+        <h3 class="welcome-text">Registration Summary</h3>
+
+        <p style="margin-bottom: 15px; font-size: 0.9rem">
+          <strong>Student:</strong>
+          <span id="confName"></span> (<span id="confMatric"></span>)
+        </p>
+
+        <div class="course-selection-container">
+          <h4 class="selection-title">Registered Courses</h4>
+
+          <div id="registeredList"></div>
+        </div>
+
+        <div
+          class="units-summary"
+          style="border-top: 2px solid #f0f7ff; padding-top: 15px"
+        >
+          <p>
+            Total Registered Units:
+            <span id="finalUnits" style="color: #05cd99; font-size: 1.2rem"
+              >0</span
+            >
+          </p>
+        </div>
+
+        <div
+          class="action-buttons"
+          style="display: flex; gap: 10px; margin-top: 20px"
+        >
+          <button
+            id="resetBtn"
+            class="login-btn"
+            style="background-color: #d8000c"
+          >
+            <i class="fa fa-refresh"></i> Reset Registration
+          </button>
+
+          <button
+            onclick="window.print()"
+            class="login-btn"
+            style="background-color: #6c757d"
+          >
+            <i class="fa fa-print"></i> Print Schedule
+          </button>
+        </div>
+      </main>
+
+      <footer>
+        <p>&copy; 2024 Student Course Registration System</p>
+      </footer>
+    </div>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>
+
+

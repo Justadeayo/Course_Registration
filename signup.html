@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <header class="reg-header">
+            <div class="header-left">
+                <h1>SWE Course Registration System(Group 2)</h1>
+                <p class="subtitle">Prototyping Model</p>
+            </div>
+            <div class="header-right">
+                <a href="#" class="nav-link"></a>
+            </div>
+        </header>
+
+        <main class="login-card registration-card">
+            <h2>Student Registration</h2>
+            
+            <form id="registrationForm">
+                <label>Full Name:</label>
+                <div class="input-group">
+                    <i class="fa fa-user"></i>
+                    <input type="text" id="fullName" placeholder="Enter your full name" required>
+                </div>
+
+                <label>Matric Number:</label>
+                <div class="input-group">
+                     <i class="fa fa-id-card"></i>
+                     <input type="number" id="matricNo" placeholder="Enter your matric number (e.g., 20240001)" required>
+                </div>
+
+                <!-- <label>Username:</label>
+                <div class="input-group">
+                    <i class="fa fa-user-circle"></i>
+                    <input type="text" id="username" placeholder="Choose a username" required>
+                </div> -->
+
+                <label>Password:</label>
+                <div class="input-group">
+                    <i class="fa fa-lock"></i>
+                    <input type="password" id="password" placeholder="Create a password" required>
+                    <i class="fa fa-eye toggle-password"></i>
+                </div>
+
+                <label>Confirm Password:</label>
+                <div class="input-group">
+                    <i class="fa fa-lock"></i>
+                    <input type="password" id="confirmPassword" placeholder="Confirm your password" required>
+                    <i class="fa fa-eye toggle-password"></i>
+                </main>
+                <button type="submit" class="login-btn">Register</button>
+              </form>
+
+
+            <div class="card-footer">
+                <p>Already have an account? <a href="login.html">Login here</a></p>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Student Course Registration System</p>
+        </footer>
+    </div>
+
+    <script src="js/index.js"></script>
+
+</body>
+</html>

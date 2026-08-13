@@ -1,0 +1,287 @@
+/* --- 1. UNIVERSAL & BASE STYLES --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body,
+html {
+  min-height: 100%;
+  width: 100%;
+  background: #f0f7ff;
+}
+
+.main-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background: #f0f7ff;
+  /* height: auto; Fix: Allows page to grow with content */
+}
+
+/* --- 2. HEADER STYLES --- */
+header {
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  color: #1a3a5f;
+}
+
+header h1 {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #5a7d9a;
+}
+
+.reg-header {
+  width: 100%;
+  max-width: 800px; /* Fix: Wider for desktop dashboard */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 0 10px;
+}
+
+.header-left {
+  text-align: left;
+}
+
+/* --- 3. CARDS (Login, Signup, Dashboard) --- */
+.login-card,
+.registration-card {
+  background: rgba(255, 255, 255, 0.95);
+  width: 100%;
+  max-width: 450px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.registration-card {
+  max-width: 550px; /* Dashboard needs a bit more room */
+}
+
+.login-card h2 {
+  color: #333;
+  margin-bottom: 25px;
+  font-size: 1.5rem;
+}
+
+/* --- 4. FORMS & INPUTS --- */
+.input-group {
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.input-group i:not(.toggle-password) {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6c8caf;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 15px 12px 40px;
+  border: 1px solid #d1e3f8;
+  background-color: #eef5ff;
+  border-radius: 6px;
+  outline: none;
+  font-size: 1rem;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.toggle-password:hover {
+  color: #4a90e2;
+}
+
+label {
+  display: block;
+  text-align: left;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+/* --- 5. BUTTON STYLES --- */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.login-btn:hover {
+  background-color: #357abd;
+}
+
+/* Specific button colors */
+#resetBtn {
+  background-color: #d8000c !important; /* Red for Reset */
+}
+
+#resetBtn:hover {
+  background-color: #a30009 !important;
+}
+
+#logoutBtn {
+  color: #d8000c;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+/* --- 6. DASHBOARD & COURSE SELECTION --- */
+.welcome-text {
+  font-size: 1.1rem;
+  color: #1a3a5f;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.course-selection-container {
+  border: 1px solid #d1e3f8;
+  border-radius: 8px;
+  background: #fff;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.course-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 15px;
+  border-bottom: 1px solid #f0f7ff;
+  transition: background 0.2s;
+}
+
+.course-item:hover {
+  background: #f9fbff;
+}
+
+.course-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-right: 12px;
+}
+
+.units-summary {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+/* --- 7. RESPONSIVE DESIGN --- */
+@media (max-width: 768px) {
+  .reg-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .login-card,
+  .registration-card {
+    width: 95%;
+  }
+
+  .access {
+    width: 90%;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1.2rem;
+  }
+
+  .login-card {
+    padding: 20px;
+  }
+}
+
+/* --- / HOMEPAGE STYLES (index.html) --- */
+.home {
+  background-color: #f0f7ff;
+  height: 90vh;
+}
+
+.homepage {
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.homepage p {
+  color: #5a7d9a;
+  margin-bottom: 20px;
+}
+
+.access {
+  display: flex;
+  width: 50%;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+#newLogin {
+  border: none;
+  background-color: #4a90e2;
+  text-decoration: none;
+  padding: 12px;
+  width: 100%;
+  color: white;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  display: inline-block;
+  transition: background 0.3s;
+}
+
+footer {
+  text-align: center;
+  margin-top: auto;
+  width: 100%;
+}
